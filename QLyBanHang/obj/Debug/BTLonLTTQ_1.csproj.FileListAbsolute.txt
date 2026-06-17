@@ -1,0 +1,532 @@
+C:\Users\VanManh\source\repos\BTLonLTTQ_1\BTLonLTTQ_1\bin\Debug\Quanlybanhang.mdf
+C:\Users\VanManh\source\repos\BTLonLTTQ_1\BTLonLTTQ_1\bin\Debug\Quanlybanhang_log.ldf
+C:\Users\VanManh\source\repos\BTLonLTTQ_1\BTLonLTTQ_1\bin\Debug\BTLonLTTQ_1.exe.config
+C:\Users\VanManh\source\repos\BTLonLTTQ_1\BTLonLTTQ_1\bin\Debug\BTLonLTTQ_1.exe
+C:\Users\VanManh\source\repos\BTLonLTTQ_1\BTLonLTTQ_1\bin\Debug\BTLonLTTQ_1.pdb
+C:\Users\VanManh\source\repos\BTLonLTTQ_1\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.csproj.AssemblyReference.cache
+C:\Users\VanManh\source\repos\BTLonLTTQ_1\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.FormLogin.resources
+C:\Users\VanManh\source\repos\BTLonLTTQ_1\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.Properties.Resources.resources
+C:\Users\VanManh\source\repos\BTLonLTTQ_1\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.csproj.GenerateResource.cache
+C:\Users\VanManh\source\repos\BTLonLTTQ_1\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.csproj.CoreCompileInputs.cache
+C:\Users\VanManh\source\repos\BTLonLTTQ_1\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.exe
+C:\Users\VanManh\source\repos\BTLonLTTQ_1\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.pdb
+C:\Users\VanManh\source\repos\BTLonLTTQ_1\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.FormRegister.resources
+C:\Users\VanManh\source\repos\BTLonLTTQ_1\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.ForgotPasswordForm.resources
+C:\Users\VanManh\source\repos\BTLonLTTQ_1\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.FormMain.resources
+C:\Users\VanManh\source\repos\BTLonLTTQ_1\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.frmDMHang.resources
+C:\Users\VanManh\source\repos\BTLonLTTQ_1\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.frmDMNhanvien.resources
+C:\Users\VanManh\source\repos\BTLonLTTQ_1\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.frmHoaDonBan.resources
+C:\Users\VanManh\source\repos\BTLonLTTQ_1\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.frmDMKhachHang.resources
+C:\Users\VanManh\source\repos\BTLonLTTQ_1\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.frmDoanhThu.resources
+C:\Users\VanManh\source\repos\BTLonLTTQ_1\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.csproj.ResolveComReference.cache
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.csproj.AssemblyReference.cache
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.csproj.ResolveComReference.cache
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.ForgotPasswordForm.resources
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.FormLogin.resources
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.FormMain.resources
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.FormRegister.resources
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.frmDMKhachHang.resources
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.frmDMNhanvien.resources
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.frmDoanhThu.resources
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.csproj.GenerateResource.cache
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.exe
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.pdb
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\bin\Debug\Quanlybanhang.mdf
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\bin\Debug\Quanlybanhang_log.ldf
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\bin\Debug\BTLonLTTQ_1.exe.config
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\bin\Debug\BTLonLTTQ_1.exe
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\bin\Debug\BTLonLTTQ_1.pdb
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.Properties.Resources.resources
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.csproj.CoreCompileInputs.cache
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.frmDMHang.resources
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\bin\Debug\SqlServerTypes\x64\msvcr120.dll
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\bin\Debug\SqlServerTypes\x64\SqlServerSpatial140.dll
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\bin\Debug\SqlServerTypes\x86\msvcr120.dll
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\bin\Debug\SqlServerTypes\x86\SqlServerSpatial140.dll
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\bin\Debug\Microsoft.ReportViewer.Common.dll
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\bin\Debug\Microsoft.ReportViewer.Design.dll
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\bin\Debug\Microsoft.SqlServer.Types.dll
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\bin\Debug\EnvDTE.dll
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\bin\Debug\stdole.dll
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\bin\Debug\de\Microsoft.ReportViewer.Common.resources.dll
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\bin\Debug\es\Microsoft.ReportViewer.Common.resources.dll
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\bin\Debug\fr\Microsoft.ReportViewer.Common.resources.dll
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\bin\Debug\it\Microsoft.ReportViewer.Common.resources.dll
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\bin\Debug\ja\Microsoft.ReportViewer.Common.resources.dll
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\bin\Debug\ko\Microsoft.ReportViewer.Common.resources.dll
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\bin\Debug\pt\Microsoft.ReportViewer.Common.resources.dll
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\bin\Debug\ru\Microsoft.ReportViewer.Common.resources.dll
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\bin\Debug\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\bin\Debug\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\bin\Debug\de\Microsoft.ReportViewer.Design.resources.dll
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\bin\Debug\es\Microsoft.ReportViewer.Design.resources.dll
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\bin\Debug\fr\Microsoft.ReportViewer.Design.resources.dll
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\bin\Debug\it\Microsoft.ReportViewer.Design.resources.dll
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\bin\Debug\ja\Microsoft.ReportViewer.Design.resources.dll
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\bin\Debug\ko\Microsoft.ReportViewer.Design.resources.dll
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\bin\Debug\pt\Microsoft.ReportViewer.Design.resources.dll
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\bin\Debug\ru\Microsoft.ReportViewer.Design.resources.dll
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\bin\Debug\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\bin\Debug\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\bin\Debug\de\Microsoft.ReportViewer.WinForms.resources.dll
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\bin\Debug\es\Microsoft.ReportViewer.WinForms.resources.dll
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\bin\Debug\fr\Microsoft.ReportViewer.WinForms.resources.dll
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\bin\Debug\it\Microsoft.ReportViewer.WinForms.resources.dll
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\bin\Debug\ja\Microsoft.ReportViewer.WinForms.resources.dll
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\bin\Debug\ko\Microsoft.ReportViewer.WinForms.resources.dll
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\bin\Debug\pt\Microsoft.ReportViewer.WinForms.resources.dll
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\bin\Debug\ru\Microsoft.ReportViewer.WinForms.resources.dll
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\bin\Debug\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\bin\Debug\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\obj\Debug\BTLonLTT.5A4D5F2E.Up2Date
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\bin\Debug\EntityFramework.dll
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\bin\Debug\EntityFramework.SqlServer.dll
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\bin\Debug\EntityFramework.xml
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\bin\Debug\EntityFramework.SqlServer.xml
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.frmMainClient.resources
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.frmSanPham.resources
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.frmDonHang.resources
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.frmGioHang.resources
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.FormLoginKhach.resources
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.FormMainLogin.resources
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.frmThemGioHang.resources
+D:\DownLoad\BTLonLTTQ_1\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.frmDatHang.resources
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\SqlServerTypes\x64\msvcr120.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\SqlServerTypes\x64\SqlServerSpatial140.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\SqlServerTypes\x86\msvcr120.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\SqlServerTypes\x86\SqlServerSpatial140.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\Quanlybanhang.mdf
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\Quanlybanhang_log.ldf
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\BTLonLTTQ_1.exe.config
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\BTLonLTTQ_1.exe
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\BTLonLTTQ_1.pdb
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\EntityFramework.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\EntityFramework.SqlServer.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\Microsoft.ReportViewer.Common.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\Microsoft.ReportViewer.Design.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\Microsoft.SqlServer.Types.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\EnvDTE.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\stdole.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\EntityFramework.xml
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\EntityFramework.SqlServer.xml
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\de\Microsoft.ReportViewer.Common.resources.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\es\Microsoft.ReportViewer.Common.resources.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\fr\Microsoft.ReportViewer.Common.resources.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\it\Microsoft.ReportViewer.Common.resources.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\ja\Microsoft.ReportViewer.Common.resources.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\ko\Microsoft.ReportViewer.Common.resources.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\pt\Microsoft.ReportViewer.Common.resources.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\ru\Microsoft.ReportViewer.Common.resources.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\de\Microsoft.ReportViewer.Design.resources.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\es\Microsoft.ReportViewer.Design.resources.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\fr\Microsoft.ReportViewer.Design.resources.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\it\Microsoft.ReportViewer.Design.resources.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\ja\Microsoft.ReportViewer.Design.resources.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\ko\Microsoft.ReportViewer.Design.resources.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\pt\Microsoft.ReportViewer.Design.resources.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\ru\Microsoft.ReportViewer.Design.resources.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\de\Microsoft.ReportViewer.WinForms.resources.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\es\Microsoft.ReportViewer.WinForms.resources.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\fr\Microsoft.ReportViewer.WinForms.resources.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\it\Microsoft.ReportViewer.WinForms.resources.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\ja\Microsoft.ReportViewer.WinForms.resources.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\ko\Microsoft.ReportViewer.WinForms.resources.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\pt\Microsoft.ReportViewer.WinForms.resources.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\ru\Microsoft.ReportViewer.WinForms.resources.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.csproj.AssemblyReference.cache
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.csproj.ResolveComReference.cache
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.ForgotPasswordForm.resources
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.FormLogin.resources
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.FormLoginKhach.resources
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.FormMain.resources
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.FormMainLogin.resources
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.FormRegister.resources
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.frmDatHang.resources
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.frmDMHang.resources
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.frmDMKhachHang.resources
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.frmDMNhanvien.resources
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.frmDoanhThu.resources
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.frmDonHang.resources
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.frmGioHang.resources
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.frmMainClient.resources
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.frmSanPham.resources
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.frmThemGioHang.resources
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.Properties.Resources.resources
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.csproj.GenerateResource.cache
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.csproj.CoreCompileInputs.cache
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTT.5A4D5F2E.Up2Date
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.exe
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.pdb
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\SqlServerTypes\x64\msvcr120.dll
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\SqlServerTypes\x64\SqlServerSpatial140.dll
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\SqlServerTypes\x86\msvcr120.dll
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\SqlServerTypes\x86\SqlServerSpatial140.dll
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\Quanlybanhang.mdf
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\Quanlybanhang_log.ldf
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\BTLonLTTQ_1.exe.config
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\BTLonLTTQ_1.exe
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\BTLonLTTQ_1.pdb
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\EntityFramework.dll
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\EntityFramework.SqlServer.dll
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\Microsoft.ReportViewer.Common.dll
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\Microsoft.ReportViewer.Design.dll
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\Microsoft.SqlServer.Types.dll
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\EnvDTE.dll
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\stdole.dll
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\EntityFramework.xml
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\EntityFramework.SqlServer.xml
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\de\Microsoft.ReportViewer.Common.resources.dll
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\es\Microsoft.ReportViewer.Common.resources.dll
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\fr\Microsoft.ReportViewer.Common.resources.dll
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\it\Microsoft.ReportViewer.Common.resources.dll
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\ja\Microsoft.ReportViewer.Common.resources.dll
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\ko\Microsoft.ReportViewer.Common.resources.dll
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\pt\Microsoft.ReportViewer.Common.resources.dll
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\ru\Microsoft.ReportViewer.Common.resources.dll
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\de\Microsoft.ReportViewer.Design.resources.dll
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\es\Microsoft.ReportViewer.Design.resources.dll
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\fr\Microsoft.ReportViewer.Design.resources.dll
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\it\Microsoft.ReportViewer.Design.resources.dll
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\ja\Microsoft.ReportViewer.Design.resources.dll
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\ko\Microsoft.ReportViewer.Design.resources.dll
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\pt\Microsoft.ReportViewer.Design.resources.dll
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\ru\Microsoft.ReportViewer.Design.resources.dll
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\de\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\es\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\fr\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\it\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\ja\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\ko\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\pt\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\ru\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.csproj.AssemblyReference.cache
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.csproj.ResolveComReference.cache
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.ForgotPasswordForm.resources
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.FormLogin.resources
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.FormLoginKhach.resources
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.FormMain.resources
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.FormMainLogin.resources
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.FormRegister.resources
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.frmDatHang.resources
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.frmDMHang.resources
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.frmDMKhachHang.resources
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.frmDMNhanvien.resources
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.frmDoanhThu.resources
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.frmDonHang.resources
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.frmGioHang.resources
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.frmMainClient.resources
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.frmSanPham.resources
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.frmThemGioHang.resources
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.Properties.Resources.resources
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.csproj.GenerateResource.cache
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.csproj.CoreCompileInputs.cache
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTT.5A4D5F2E.Up2Date
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.exe
+D:\Lập trình web\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.pdb
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\SqlServerTypes\x64\msvcr120.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\SqlServerTypes\x64\SqlServerSpatial140.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\SqlServerTypes\x86\msvcr120.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\SqlServerTypes\x86\SqlServerSpatial140.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\Quanlybanhang.mdf
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\Quanlybanhang_log.ldf
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\BTLonLTTQ_1.exe.config
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\BTLonLTTQ_1.exe
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\BTLonLTTQ_1.pdb
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\EntityFramework.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\EntityFramework.SqlServer.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\Microsoft.ReportViewer.Common.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\Microsoft.ReportViewer.Design.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\Microsoft.SqlServer.Types.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\EnvDTE.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\stdole.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\EntityFramework.xml
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\EntityFramework.SqlServer.xml
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\de\Microsoft.ReportViewer.Common.resources.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\es\Microsoft.ReportViewer.Common.resources.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\fr\Microsoft.ReportViewer.Common.resources.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\it\Microsoft.ReportViewer.Common.resources.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\ja\Microsoft.ReportViewer.Common.resources.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\ko\Microsoft.ReportViewer.Common.resources.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\pt\Microsoft.ReportViewer.Common.resources.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\ru\Microsoft.ReportViewer.Common.resources.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\de\Microsoft.ReportViewer.Design.resources.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\es\Microsoft.ReportViewer.Design.resources.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\fr\Microsoft.ReportViewer.Design.resources.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\it\Microsoft.ReportViewer.Design.resources.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\ja\Microsoft.ReportViewer.Design.resources.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\ko\Microsoft.ReportViewer.Design.resources.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\pt\Microsoft.ReportViewer.Design.resources.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\ru\Microsoft.ReportViewer.Design.resources.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\de\Microsoft.ReportViewer.WinForms.resources.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\es\Microsoft.ReportViewer.WinForms.resources.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\fr\Microsoft.ReportViewer.WinForms.resources.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\it\Microsoft.ReportViewer.WinForms.resources.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\ja\Microsoft.ReportViewer.WinForms.resources.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\ko\Microsoft.ReportViewer.WinForms.resources.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\pt\Microsoft.ReportViewer.WinForms.resources.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\ru\Microsoft.ReportViewer.WinForms.resources.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.csproj.AssemblyReference.cache
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.csproj.ResolveComReference.cache
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.ForgotPasswordForm.resources
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.FormLogin.resources
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.FormLoginKhach.resources
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.FormMain.resources
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.FormMainLogin.resources
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.FormRegister.resources
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.frmDatHang.resources
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.frmDMHang.resources
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.frmDMKhachHang.resources
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.frmDMNhanvien.resources
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.frmDoanhThu.resources
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.frmDonHang.resources
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.frmGioHang.resources
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.frmMainClient.resources
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.frmSanPham.resources
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.frmThemGioHang.resources
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.Properties.Resources.resources
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.csproj.GenerateResource.cache
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.csproj.CoreCompileInputs.cache
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTT.5A4D5F2E.Up2Date
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.exe
+D:\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.pdb
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\SqlServerTypes\x64\msvcr120.dll
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\SqlServerTypes\x64\SqlServerSpatial140.dll
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\SqlServerTypes\x86\msvcr120.dll
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\SqlServerTypes\x86\SqlServerSpatial140.dll
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\Quanlybanhang.mdf
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\Quanlybanhang_log.ldf
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\BTLonLTTQ_1.exe.config
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\BTLonLTTQ_1.exe
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\BTLonLTTQ_1.pdb
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\EntityFramework.dll
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\Microsoft.ReportViewer.Common.dll
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\Microsoft.ReportViewer.Design.dll
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\Microsoft.SqlServer.Types.dll
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\EnvDTE.dll
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\stdole.dll
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\EntityFramework.xml
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\de\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\es\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\fr\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\it\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\ja\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\ko\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\pt\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\ru\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\de\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\es\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\fr\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\it\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\ja\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\ko\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\pt\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\ru\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\de\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\es\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\fr\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\it\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\ja\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\ko\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\pt\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\ru\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.csproj.AssemblyReference.cache
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.csproj.ResolveComReference.cache
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.ForgotPasswordForm.resources
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.FormLogin.resources
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.FormLoginKhach.resources
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.FormMain.resources
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.FormMainLogin.resources
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.FormRegister.resources
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.frmDatHang.resources
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.frmDMHang.resources
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.frmDMKhachHang.resources
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.frmDMNhanvien.resources
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.frmDoanhThu.resources
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.frmDonHang.resources
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.frmGioHang.resources
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.frmMainClient.resources
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.frmSanPham.resources
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.frmThemGioHang.resources
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.Properties.Resources.resources
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.csproj.GenerateResource.cache
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.csproj.CoreCompileInputs.cache
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTT.5A4D5F2E.Up2Date
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.exe
+C:\Users\VanManh\Downloads\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.pdb
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\SqlServerTypes\x64\msvcr120.dll
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\SqlServerTypes\x64\SqlServerSpatial140.dll
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\SqlServerTypes\x86\msvcr120.dll
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\SqlServerTypes\x86\SqlServerSpatial140.dll
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\Quanlybanhang.mdf
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\Quanlybanhang_log.ldf
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\BTLonLTTQ_1.exe.config
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\BTLonLTTQ_1.exe
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\BTLonLTTQ_1.pdb
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\EntityFramework.dll
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\Microsoft.ReportViewer.Common.dll
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\Microsoft.ReportViewer.Design.dll
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\Microsoft.SqlServer.Types.dll
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\EnvDTE.dll
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\stdole.dll
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\EntityFramework.xml
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\de\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\es\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\fr\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\it\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\ja\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\ko\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\pt\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\ru\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\de\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\es\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\fr\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\it\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\ja\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\ko\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\pt\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\ru\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\de\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\es\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\fr\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\it\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\ja\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\ko\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\pt\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\ru\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\bin\Debug\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.csproj.AssemblyReference.cache
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.exe.config
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.csproj.ResolveComReference.cache
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.ForgotPasswordForm.resources
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.FormLogin.resources
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.FormLoginKhach.resources
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.FormMain.resources
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.FormMainLogin.resources
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.FormRegister.resources
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.frmDatHang.resources
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.frmDMHang.resources
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.frmDMKhachHang.resources
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.frmDMNhanvien.resources
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.frmDoanhThu.resources
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.frmDonHang.resources
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.frmGioHang.resources
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.frmMainClient.resources
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.frmSanPham.resources
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.frmThemGioHang.resources
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.Properties.Resources.resources
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.csproj.GenerateResource.cache
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTT.5A4D5F2E.Up2Date
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.exe
+C:\Users\Admin\Downloads\Nhom_15\BTLonLTTQ_1 (1)\BTLonLTTQ_1 (1)\BTLonLTTQ_1\obj\Debug\BTLonLTTQ_1.pdb
